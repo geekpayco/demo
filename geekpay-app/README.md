@@ -26,5 +26,4 @@ This is the code that runs [app.geekpay.co](https://app.geekpay.co) today, share
 GeekPay's NEAR smart contract is public, under GPL-2.0, in [`near-contract/`](../near-contract).
 
 ## What this code doesn't include
-- **The relaunch**, now being built for release in mid-January 2027: new sign-in and wallets, payroll in one approval, Checks, reports and the AI financial agent.
-- **Any Stellar work.** Everything on Stellar is what the SCF #46 award would fund.
+The relaunch: everything shown in the [click-through prototype](https://geekpayco.github.io/demo/), shipping in mid-January 2027. It rebuilds this app, and its code isn't public before release.
