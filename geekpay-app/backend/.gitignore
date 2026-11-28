@@ -1,0 +1,7 @@
+node_modules
+.vscode
+# .env
+.near-credentials
+build
+.idea
+.DS_Store

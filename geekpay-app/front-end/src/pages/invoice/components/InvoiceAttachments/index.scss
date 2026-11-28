@@ -1,0 +1,103 @@
+@import 'styles/index.scss';
+
+$icon-height: 48px;
+$container-height: 52px;
+
+.documents-container {
+	.files-ui-layer {
+		width: auto;
+	}
+
+	.files-ui-file-card-upload-layer .elevation-list-card {
+		left: 35px;
+	}
+
+	.file-card-right-layer-footer {
+		display: none;
+	}
+
+	.files-ui-file-card-main-container.elevation-4 {
+		box-shadow: none;
+	}
+
+	.files-ui-file-card-main-container {
+		min-height: $container-height;
+		width: 100%;
+	}
+
+	.files-ui-file-card-main-container .files-ui-file-card-main-layer-container {
+		height: $container-height;
+		width: 100%;
+	}
+
+	.files-ui-file-card-main-container .files-ui-file-card-main-layer-container .file-card-main-layer .file-card-icon-plus-data .file-card-icon-container {
+		height: $icon-height;
+		width: $icon-height;
+		overflow: visible;
+
+		.file-card-status-layer {
+			padding: 0;
+		}
+
+		.file-card-icon-layer {
+			height: $icon-height;
+			width: $icon-height;
+			overflow: visible;
+		}
+	}
+
+	.files-ui-file-icon {
+		min-width: 12px;
+		min-height: 12px;
+	}
+
+	.files-ui-tooltip.card .files-ui-tooltiptext {
+		width: 100%;
+	}
+
+	.file-card-right-layer-header {
+		margin-right: 0;
+	}
+
+	.files-ui-file-item-status-container {
+		background-color: rgb(255 255 255 / 90%);
+		font-size: 0;
+		padding: 1px;
+		white-space: nowrap;
+
+		&.file-status-ok {
+			color: #4caf50;
+		}
+
+		.status-icon {
+			margin-right: 2px;
+		}
+	}
+
+	.file-card-size {
+		overflow: hidden;
+		white-space: nowrap;
+		text-overflow: ellipsis;
+		height: 15px;
+	}
+
+	.elevation-layer-container {
+		scale: 55%;
+	}
+
+	.files-ui-file-card-main-container .files-ui-file-card-main-layer-container .file-card-main-layer .file-card-icon-plus-data .file-card-data {
+		justify-content: start;
+		padding-right: 0;
+		width: 180px;
+		color: $black-100-color;
+
+		.file-card-name {
+			font-size: $font-size12;
+			font-weight: $font-semi-bold;
+		}
+
+		.file-card-size {
+			font-size: $font-size10;
+		}
+	}
+}

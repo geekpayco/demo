@@ -1,0 +1,33 @@
+.wallet__wrapper {
+	position: relative;
+	margin-top: 20px;
+}
+
+.wallet-svg {
+	filter: drop-shadow(0px -4px 20px rgba(151, 150, 168, 0.3));
+	position: absolute;
+	z-index: -1;
+	top: 0;
+	left: 0;
+	width: 100%;
+}
+
+.wallet__info {
+	display: flex;
+	justify-content: space-between;
+	width: 100%;
+	padding: 13px 14px;
+	position: relative;
+	z-index: 1;
+}
+
+.wallet__info__balance {
+}
+
+.wallet__info__desc {
+}
+
+.wallet-logo {
+	height: 20px;
+	margin: auto 0;
+}

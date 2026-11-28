@@ -1,0 +1,101 @@
+@import 'styles/index.scss';
+
+.header {
+	display: flex;
+	justify-content: center;
+	width: 100%;
+	min-width: 1280px;
+	height: 70px;
+	background: $main-white-color;
+	color: $black-100-color;
+}
+
+.header__content {
+	width: 1280px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.header__main {
+	height: 100%;
+	display: flex;
+	flex: 1 80%;
+}
+
+.header__right-bar {
+	min-width: 305px;
+	height: 100%;
+	padding: 10px 0;
+	flex-shrink: 0;
+
+	// Header
+
+	.header__user-menu {
+		display: flex;
+		margin-right: 5px;
+	}
+
+	.header__user-menu-title {
+		line-height: 0;
+	}
+}
+
+.header__user-menu__icons {
+	display: flex;
+	align-items: center;
+	position: relative;
+
+	& .company-not-filled {
+		position: absolute;
+		top: -12px;
+		right: 7px;
+		color: $system-red-color;
+		font-size: 16px;
+	}
+}
+
+// Header --> Popover
+
+.header-menu-divider {
+	display: block;
+	height: 1px;
+	background: $black-100-color;
+}
+
+.user-menu__link {
+	display: flex;
+	align-items: center;
+	font: $font-body-link;
+	width: 100%;
+
+	& .company-not-filled {
+		position: absolute;
+		color: $system-red-color;
+		font-size: 16px;
+		bottom: 15px;
+	}
+
+	&.active {
+		cursor: default;
+	}
+}
+
+.user-menu__link .nav__link_underline {
+	bottom: -5px;
+}
+
+.user-menu__link:not(.active):hover,
+.nav__link:not(.active):hover {
+	& .nav__link_underline {
+		background: $main-gradient;
+	}
+}
+
+.logo__wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	width: 140px;
+}
+

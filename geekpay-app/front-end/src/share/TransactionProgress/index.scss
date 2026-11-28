@@ -1,0 +1,8 @@
+@import 'styles/index.scss';
+
+.transaction-pending__note {
+  & .transaction-important {
+    font-size: inherit;
+    font-weight: 600;
+  }
+}

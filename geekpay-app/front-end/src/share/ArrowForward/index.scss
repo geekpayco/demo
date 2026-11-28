@@ -1,0 +1,13 @@
+@import 'styles/index.scss';
+
+.MuiSvgIcon-root.arrow-forward {
+	transform: rotate(90deg);
+	font-size: 12px;
+	margin-left: 5px;
+	color: $black-100-color;
+	transition: 0.3s;
+
+	&_active {
+		transform: rotate(270deg);
+	}
+}

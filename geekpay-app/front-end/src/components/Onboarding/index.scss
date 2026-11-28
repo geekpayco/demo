@@ -1,0 +1,109 @@
+@import 'styles/index.scss';
+
+.toggle-onboarding-absolute {
+	position: absolute;
+	right: 350px;
+
+	.toggle-onboarding {
+		position: fixed;
+		bottom: 32px;
+		z-index: 10;
+
+		&.MuiButton-root.MuiButton-contained {
+
+			.onboarding-text {
+                display: flex;
+                padding: 15px 20px;
+				font: $font-caps-condensed;
+				font-size: 14px;
+			}
+
+			&.active {
+				border: double 1px transparent;
+				border-radius: 40px;
+
+				background-origin: border-box;
+				background-clip: content-box, border-box;
+
+				background-image: linear-gradient($main-white-color, $main-white-color),
+				radial-gradient(circle at top left, #564ae4, #d07ce6);
+
+				transition: 0s;
+
+				.onboarding-text {
+					background: $main-gradient;
+					-webkit-background-clip: text;
+					-webkit-text-fill-color: transparent;
+				}
+			}
+		}
+	}
+}
+
+.onboarding-steps {
+	background: $main-white-color;
+	border-radius: $blockBorderRadius;
+	overflow: hidden;
+	width: 420px;
+	box-shadow: 0px 2px 4px -1px rgba(0,0,0,0.2), 0px 4px 5px 0px rgba(0,0,0,0.14), 0px 1px 10px 0px rgba(0,0,0,0.12);
+}
+
+.onboarding-steps__header {
+	background: $main-active-color;
+	position: relative;
+    & > .avatar-wrapper {
+      height: 70px;
+      width: 70px;
+      margin-left: 15px;
+    }
+    .avatar-background {
+      height: 130%;
+      width: 130%;
+    }
+    .profile-settings-avatar {
+      font-size: 35px;
+      height: 100%;
+      width: 100%;
+    }
+}
+
+.onboarding-steps__todos {
+	li:not(:last-of-type) {
+		margin-bottom: $half-padding-wrapper;
+	}
+    .onboarding-list-btn {
+        & .MuiButton-root {
+          font-size: 10px;
+        }
+    }
+}
+
+.onboarding-steps__hide {
+	position: absolute;
+	top: 12px;
+	right: 12px;
+	cursor: pointer;
+
+	&.MuiSvgIcon-root {
+		font-size: $font-size24;
+		transform: rotate(90deg);
+	}
+}
+
+.modal__section.onboarding-steps__congrats-modal {
+	width: 603px;
+	height: 352px;
+	max-width: 603px;
+
+	.all-set-message {
+		margin: 43px 0;
+	}
+
+	.congrats-emoji {
+		font-size: 32px;
+	}
+}
+
+.onboarding-steps__emoji {
+	font-size: 18px;
+}

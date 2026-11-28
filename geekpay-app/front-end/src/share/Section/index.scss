@@ -1,0 +1,12 @@
+@import 'styles/index.scss';
+
+.section-wrapper {
+	border-radius: $blockBorderRadius;
+	box-shadow: $main-box-shadow;
+	background-color: $main-white-color;
+	padding: 24px;
+
+	&.without-padding {
+		padding: 0px;
+	}
+}

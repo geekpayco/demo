@@ -1,0 +1,35 @@
+@import 'styles/index.scss';
+
+.invoice__table__row {
+	position: relative;
+
+	&:nth-child(even) {
+		background-color: $light-grey-color;
+	}
+
+	& td {
+		height: 60px;
+	}
+
+	& td:nth-child(-n + 2) {
+		padding-left: $general-padding-wrapper;
+	}
+
+	& td:nth-child(2),
+	& td:nth-child(3) {
+		padding-right: 32px;
+	}
+
+	&.with-action td:nth-last-child(2),
+	&:not(.with-action) td:last-child {
+		text-align: right;
+	}
+
+	&.with-action td:last-child {
+		text-align: center;
+	}
+
+	&:not(.with-action) td:last-child {
+		padding-right: $general-padding-wrapper;
+	}
+}

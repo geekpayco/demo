@@ -1,0 +1,7 @@
+@import 'styles/index.scss';
+
+.MuiIconButton-root.success-dialog__button-clear {
+	position: absolute;
+	top: $general-padding-wrapper;
+	right: $general-padding-wrapper;
+}

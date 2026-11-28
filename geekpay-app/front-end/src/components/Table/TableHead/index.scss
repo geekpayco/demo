@@ -1,0 +1,21 @@
+@import 'styles/index.scss';
+
+.table__head {
+	position: relative;
+	color: $black-40-color;
+	border-bottom: 1px solid $black-20-color;
+
+	& th {
+		padding-top: 13px;
+		padding-bottom: 8px;
+
+		&:first-child {
+			padding-left: $general-padding-wrapper;
+			padding-right: 20px;
+		}
+
+		&:last-child {
+			padding-right: $general-padding-wrapper;
+		}
+	}
+}

@@ -1,0 +1,13 @@
+# pnpm's node_modules is a symlink farm pointing at absolute host paths — copying it into the
+# image produces broken links. Always install inside the container instead.
+node_modules
+build
+
+.git
+.gitignore
+.gitlab-ci.yml
+
+# local-only artefacts
+.env.bak-before-local
+*.log
+.DS_Store

@@ -1,0 +1,205 @@
+@import 'styles/index.scss';
+
+@mixin button-style {
+	border-radius: 40px;
+	font: $font-caps-condensed;
+	border: 0;
+	padding: 0;
+	box-shadow: none;
+}
+
+.MuiButton-root.MuiButton-contained,
+.MuiButton-root.MuiButton-outlined,
+.MuiButton-root.MuiButton-text {
+	&.margin-left {
+		margin-left: 15px;
+	}
+
+	&.margin-right {
+		margin-right: 15px;
+	}
+
+	&.margin-top {
+		margin-top: 15px;
+	}
+
+	&.width-medium {
+		width: 74px;
+	}
+
+	&.width-big {
+		width: 167px;
+	}
+
+	&.width-full {
+		width: 100%;
+	}
+
+	&.height-small {
+		height: 28px;
+	}
+
+	&.height-medium {
+		height: 36px;
+	}
+
+	&.height-big {
+		height: 44px;
+	}
+}
+
+.MuiButton-root.MuiButton-contained,
+.MuiButton-root.MuiButton-text {
+	@include button-style;
+
+	&.height-small {
+		padding: 7px 16px;
+	}
+
+	&.height-medium {
+		padding: 11px 24px;
+	}
+
+	&.secondary, &.rounded {
+		background-color: #322a871a;
+		color: $black-100-color;
+
+		&:hover {
+			background: rgba(50, 42, 135, 0.06);
+			border: 0;
+		}
+	}
+
+	&.primary {
+		color: $main-white-color;
+		background: $main-gradient;
+		transition: 0s;
+
+		&:hover {
+			background: $main-gradient;
+		}
+	}
+
+	&.success {
+		color: $main-white-color;
+		background: $success-gradient;
+		transition: 0s;
+
+		&:hover {
+			background: $success-gradient;
+		}
+	}
+
+	&.danger {
+		color: $main-white-color;
+		background: $danger-gradient;
+		transition: 0s;
+
+		&:hover {
+			background: $danger-gradient;
+		}
+	}
+
+	&.rounded {
+		min-width: auto;
+		padding: 0;
+		border-radius: 50%;
+
+		&.height-small {
+			width: 27px;
+			height: 27px;
+		}
+
+		&.height-medium {
+			width: 36px;
+			height: 36px;
+		}
+	}
+
+	&.danger, &.success {
+		filter: grayscale(.5);
+
+		&:hover {
+			filter: none;
+		}
+
+		&.active {
+			filter: none;
+		}
+	}
+}
+
+.MuiButton-root.MuiButton-text {
+	@include button-style;
+	border-radius: 0;
+	color: $black-100-color;
+
+	&.without-uppercase {
+		font: $font-body-link;
+		text-transform: none;
+
+		&.invisible {
+			opacity: 0;
+			pointer-events: none;
+		}
+	}
+}
+
+.MuiButton-root.MuiButton-outlined {
+	@include button-style;
+	color: $black-100-color;
+
+	height: 28px;
+
+	border: double 1px transparent;
+	border-radius: 40px;
+
+	background-origin: border-box;
+	background-clip: content-box, border-box;
+
+	background-image: linear-gradient($main-white-color, $main-white-color),
+		radial-gradient(circle at top left, #564ae4, #d07ce6);
+
+	transition: 0s;
+
+	&:focus,
+	&:hover {
+		color: $main-white-color;
+		background: $main-gradient;
+		border-color: $main-white-color;
+	}
+
+	&.without-uppercase {
+		font: $font-body-link;
+		text-transform: none;
+
+		&.invisible {
+			opacity: 0;
+			pointer-events: none;
+		}
+	}
+
+	& .outlined-text {
+		padding: 7px 16px;
+		text-transform: none !important;
+	}
+
+	&:not(:hover, :focus, :active, .Mui-disabled) .gradient-text {
+		background: $main-gradient;
+
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+	}
+}
+
+.MuiButton-root.Mui-disabled:not(.MuiButton-text) {
+	background: $black-40-color !important;
+	color: $main-white-color !important;
+}
+
+.MuiButtonBase-root.MuiButton-root.MuiButton-text {
+	&,
+	& .MuiSvgIcon-root {
+		min-width: auto;
+	}
+}

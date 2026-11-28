@@ -1,0 +1,22 @@
+.approvals-required-error {
+	position: absolute;
+	top: 100%;
+}
+
+.MuiFormControl-root.MuiTextField-root {
+	&.inline-input {
+		&, & .MuiInput-input {
+			display: inline-flex;
+			width: 60px;
+			padding: 0;
+			height: auto;
+			font-weight: 600;
+		}
+	}
+}
+
+.invoice-review-settings {
+	.MuiAutocomplete-root .MuiInputBase-root.MuiInputBase-formControl {
+		margin-top: 0;
+	}
+}

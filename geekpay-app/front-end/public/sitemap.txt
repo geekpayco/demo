@@ -1,0 +1,2 @@
+https://app.geekpay.co/auth/signup
+https://app.geekpay.co/auth/login

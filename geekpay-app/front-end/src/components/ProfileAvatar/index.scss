@@ -1,0 +1,47 @@
+@import 'styles/index.scss';
+
+.avatar-wrapper {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 124px;
+	height: 124px;
+	margin: 0 auto;
+}
+
+.avatar-background {
+	position: absolute;
+	width: 124px;
+	height: 124px;
+	background: #cfd1eb;
+	opacity: 0.25;
+	left: 50%;
+	transform: translate(-50%, 0%);
+	border-radius: 50%;
+	z-index: 1;
+}
+
+.profile-settings-avatar, .MuiAvatar-root.MuiAvatar-circular.MuiAvatar-colorDefault.profile-settings-avatar {
+	margin: auto;
+	z-index: 2;
+}
+
+.modify-avatar {
+	position: absolute;
+	width: 96px;
+	height: 96px;
+	left: 50%;
+	transform: translate(-50%, 0%);
+	background: rgba(231, 228, 252, 0.3);
+	border-radius: 50%;
+	z-index: 3;
+	opacity: 0;
+	transition: 0.2s opacity linear;
+	backdrop-filter: blur(2px);
+
+	&:hover {
+		opacity: 1;
+	}
+}
+

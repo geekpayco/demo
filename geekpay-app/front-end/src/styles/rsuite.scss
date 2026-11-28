@@ -1,0 +1,54 @@
+@import 'colors';
+
+$picker-range-highlight: #eabcf8;
+$picker-option-hover: #f7e5ff;
+
+:root {
+	--rs-text-primary: #{$black-80-color};
+	--rs-btn-primary-bg: #{$main-active-color};
+	--rs-btn-primary-hover-bg: #{$main-active-color};
+	--rs-btn-link-text: #{$main-active-color};
+	--rs-btn-link-hover-text: #{$main-active-color};
+	--rs-input-focus-border: #{$main-active-color};
+	--rs-bg-active: #{$main-active-color};
+	--rs-calendar-cell-selected-hover-bg: #{$main-active-color};
+	--rs-calendar-range-bg: #{$picker-range-highlight};
+	--rs-listbox-option-hover-bg: #{$picker-option-hover};
+	--rs-listbox-option-hover-text: #{$main-active-color};
+	--rs-input-bg: #{$light-grey-color};
+}
+
+.rs-picker-input-group {
+	min-width: 75px;
+	border: none;
+
+	&:hover,
+	&:focus-within {
+		border: none;
+	}
+}
+
+.rs-date-range-input {
+	padding-left: 11px;
+}
+
+.rs-picker-toggle-indicator .rs-picker-clean:hover {
+	color: $main-active-color;
+}
+
+.rs-picker-popup {
+	.rs-calendar {
+		min-width: 246px;
+	}
+
+	&.rs-picker-popup-daterange .rs-picker-toolbar-ranges {
+		display: flex;
+		justify-content: space-between;
+		max-width: none;
+		margin-bottom: 12px;
+	}
+}
+
+.rs-picker-daterange-header.rs-picker-daterange-header {
+	display: none;
+}

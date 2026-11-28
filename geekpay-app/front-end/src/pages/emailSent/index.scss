@@ -1,0 +1,10 @@
+@import 'styles/index.scss';
+
+.email-sent {
+	width: 300px;
+	justify-content: center;
+
+	.mail-icon {
+		font-size: $largeIconSize;
+	}
+}

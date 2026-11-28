@@ -1,0 +1,55 @@
+@import 'styles/index.scss';
+
+.MuiFormControl-root {
+	margin: 0 !important;
+}
+
+.MuiFormControl-root.MuiTextField-root {
+	width: 100%;
+
+	&.table__searcher {
+		height: 100%;
+		min-width: 150px;
+		max-width: 334px;
+	}
+}
+.MuiTextField-root .MuiInput-input {
+	font: $font-body-medium;
+	color: $black-80-color;
+}
+
+.MuiTextField-root .MuiInputLabel-root {
+	display: flex;
+	align-items: center;
+	font: $font-body-medium;
+	color: $black-40-color;
+
+	.MuiSvgIcon-root {
+		margin-right: 2px;
+	}
+}
+
+.MuiTextField-root .MuiInputLabel-root.Mui-focused {
+	color: $black-40-color;
+}
+
+.MuiTextField-root .MuiInput-underline {
+	&:before {
+		border-bottom: 1.5px solid $black-20-color;
+	}
+
+	&.MuiInput-underline:hover:before {
+		border: 0;
+		height: 2px;
+		background: $main-gradient;
+	}
+}
+
+.MuiTextField-root .MuiInput-root.Mui-focused,
+.MuiTextField-root .MuiInput-root {
+	&::after {
+		border: 0;
+		height: 2px;
+		background-color: $black-70-color;
+	}
+}

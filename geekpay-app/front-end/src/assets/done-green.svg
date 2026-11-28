@@ -1,0 +1,34 @@
+<svg width="97" height="97" viewBox="0 0 97 97" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Property 1=Conffeti">
+<circle id="3" opacity="0.25" cx="49" cy="49" r="30" fill="#3EC70B"/>
+<circle id="2" opacity="0.25" cx="48.5" cy="48.5" r="48.5" fill="#3EC70B"/>
+<g id="Confetti" opacity="0.01">
+<circle id="1" cx="40.4731" cy="34.7895" r="3.78947" fill="url(#paint0_linear_1691_13285)"/>
+<circle id="2_2" cx="63.9196" cy="53.4999" r="1.65789" fill="url(#paint1_linear_1691_13285)"/>
+<circle id="3_2" cx="33.8421" cy="64.1578" r="2.34211" stroke="url(#paint2_linear_1691_13285)"/>
+<circle id="4" cx="60.6061" cy="34.5526" r="0.684211" stroke="url(#paint3_linear_1691_13285)"/>
+<rect id="5" opacity="0.5" x="51" y="73" width="4.19048" height="4.19048" fill="#4795DC"/>
+<rect id="6" opacity="0.5" x="51" y="73" width="4.19048" height="4.19048" fill="#4795DC"/>
+</g>
+<circle id="1_2" cx="48.5" cy="48.5" r="34.5" fill="#3EC70B"/>
+<path id="Check 1" d="M46.0089 63.9928C45.4527 64.5491 44.5508 64.5491 43.9946 63.9928L31.0072 51.0054C30.4509 50.4492 30.4509 49.5473 31.0072 48.9911L33.9922 46.006C34.5485 45.4497 35.4503 45.4498 36.0066 46.006L45.0018 55.0012L63.9926 36.007C64.5487 35.4508 65.4503 35.4506 66.0067 36.0066L68.9945 38.9922C69.5511 39.5484 69.5512 40.4506 68.9948 41.0069L46.0089 63.9928Z" fill="white"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_1691_13285" x1="44.0604" y1="30.1388" x2="34.1648" y2="34.1794" gradientUnits="userSpaceOnUse">
+<stop stop-color="#564AE4"/>
+<stop offset="1" stop-color="#D07CE6"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1691_13285" x1="65.4891" y1="51.4652" x2="61.1598" y2="53.233" gradientUnits="userSpaceOnUse">
+<stop stop-color="#564AE4"/>
+<stop offset="1" stop-color="#D07CE6"/>
+</linearGradient>
+<linearGradient id="paint2_linear_1691_13285" x1="36.5326" y1="60.6697" x2="29.1109" y2="63.7002" gradientUnits="userSpaceOnUse">
+<stop stop-color="#564AE4"/>
+<stop offset="1" stop-color="#D07CE6"/>
+</linearGradient>
+<linearGradient id="paint3_linear_1691_13285" x1="61.7271" y1="33.0993" x2="58.6348" y2="34.362" gradientUnits="userSpaceOnUse">
+<stop stop-color="#564AE4"/>
+<stop offset="1" stop-color="#D07CE6"/>
+</linearGradient>
+</defs>
+</svg>

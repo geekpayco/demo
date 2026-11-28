@@ -1,0 +1,21 @@
+version: '0.0.1-debian-bookworm-node-18-firefox-esr'
+services:
+  postgres:
+    image: postgres:latest
+    container_name: postgres
+    ports:
+      - '6500:5432'
+    volumes:
+      - progresDB:/var/lib/postgresql/data
+    env_file:
+      - ./.env
+
+  web:
+    build: .
+    ports:
+      - '8000:8000'
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+volumes:
+  progresDB:

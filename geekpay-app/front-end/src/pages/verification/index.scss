@@ -1,0 +1,16 @@
+@import 'styles/index.scss';
+
+.verification {
+	width: 260px;
+	justify-content: space-evenly;
+
+	.hourglass-icon,
+	.error-icon {
+		font-size: $largeIconSize;
+		color: $system-yellow-color;
+
+		&.expired {
+			color: $system-red-color;
+		}
+	}
+}

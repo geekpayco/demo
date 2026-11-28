@@ -1,0 +1,16 @@
+@import 'styles/index.scss';
+
+$height-h2: 33px;
+
+.withdraw-button {
+	width: 100%;
+	margin-top: $general-padding-wrapper;
+}
+
+.withdraw__selective-list {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin-top: $general-padding-wrapper;
+	height: calc(100% - $height-h2 - $general-padding-wrapper);
+}

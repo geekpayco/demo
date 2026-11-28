@@ -1,0 +1,80 @@
+@import 'styles/index.scss';
+
+.checkbox {
+	position: relative;
+	width: 18px;
+	height: 18px;
+	border-radius: 4px;
+	appearance: none;
+	outline: 0;
+	border: 2px solid $black-40-color;
+	flex-shrink: 0;
+	cursor: pointer;
+
+	&[disabled] {
+		border-color: $black-20-color;
+		background: $black-20-color;
+		cursor: not-allowed;
+	}
+
+	&.medium {
+		&::before {
+			position: absolute;
+			content: '';
+			display: block;
+			top: 2px;
+			left: 6px;
+			width: 4px;
+			height: 9px;
+			border-style: solid;
+			border-color: #fff;
+			border-width: 0 2px 2px 0;
+			transform: rotate(45deg);
+			opacity: 0;
+		}
+	}
+
+	&::before {
+		position: absolute;
+		content: '';
+		display: block;
+		top: 2px;
+		left: 5.5px;
+		width: 4px;
+		height: 9px;
+		border-style: solid;
+		border-color: #fff;
+		border-width: 0 2px 2px 0;
+		transform: rotate(45deg);
+		opacity: 0;
+	}
+
+	&:checked {
+		background: $main-gradient;
+		border: none;
+
+		&[disabled] {
+			filter: grayscale(1);
+			cursor: not-allowed;
+		}
+
+		&::before {
+			opacity: 1;
+		}
+	}
+}
+
+.checkbox-container {
+	display: flex;
+	align-items: center;
+	position: relative;
+
+	.terms-of-use-msg {
+		padding: 9px;
+	}
+
+	.terms-of-use-checkbox {
+		align-self: start;
+		margin-top: 11px;
+	}
+}

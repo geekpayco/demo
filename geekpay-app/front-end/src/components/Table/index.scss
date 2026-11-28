@@ -1,0 +1,134 @@
+@import 'styles/index.scss';
+
+$column-text-align-left: left;
+$column-text-align-right: right;
+
+.table {
+	width: 100%;
+	border-collapse: collapse;
+
+	.tags-cell {
+		width: 150px;
+	}
+
+	&.users-table {
+		& th,
+		.table__row td {
+			& {
+				// Checkbox
+				text-align: $column-text-align-left;
+			}
+		}
+
+		& th,
+		.table__row td {
+			&:last-child {
+				// Invoice amount
+				text-align: $column-text-align-right;
+			}
+		}
+	}
+
+	&.invoices-table, &.checkout-table {
+		& th,
+		.table__row td {
+			text-align: $column-text-align-left;
+
+			&:not(.tags-cell) {
+				white-space: nowrap;
+			}
+
+			.MuiChip-root.tag-chip .MuiChip-label {
+				max-width: 100px;
+			}
+		}
+
+		& th,
+		.table__row td {
+			&:last-child {
+				text-align: $column-text-align-right;
+			}
+		}
+	}
+
+	&.invoice-reports-table {
+		& th,
+		.table__row td {
+			text-align: $column-text-align-right;
+		}
+
+		& th,
+		.table__row td {
+			&:first-child {
+				// Name
+				text-align: $column-text-align-left;
+			}
+		}
+
+		& th,
+		.table__row td {
+			&:nth-child(2),
+			&:nth-child(3),
+			&:nth-child(4) {
+				// Date
+				text-align: $column-text-align-left;
+			}
+		}
+
+		& th,
+		.table__row td {
+			&:nth-child(7) {
+				// Currency
+				text-align: $column-text-align-left;
+				padding-left: $half-padding-wrapper;
+			}
+		}
+	}
+}
+
+.columns__checkbox {
+	text-align: left;
+}
+
+.table__row {
+	position: relative;
+
+	td {
+		padding-top: $half-padding-wrapper;
+		padding-bottom: $half-padding-wrapper;
+	}
+
+	& td:first-child {
+		padding-left: $general-padding-wrapper;
+	}
+
+	& td:last-child {
+		padding-right: $general-padding-wrapper;
+	}
+
+	&:hover {
+		background-color: $light-brand-color;
+	}
+
+	&.checked {
+		background-color: $light-brand-color;
+	}
+}
+
+.table__head__filter-icon-button {
+	margin-left: 3px;
+	padding: 3px;
+}
+
+.table__head__filter-arrow-icon {
+	stroke-width: 1px;
+	stroke: rgba(0, 0, 0, 0.54);
+
+	&_asc {
+		transform: rotate(270deg);
+	}
+
+	&_desc {
+		transform: rotate(90deg);
+	}
+}

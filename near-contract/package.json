@@ -1,0 +1,25 @@
+{
+  "name": "geekpay",
+  "scripts": {
+    "prebuild": "rustup target add wasm32-unknown-unknown",
+    "build": "cargo build --target wasm32-unknown-unknown --release",
+    "build:mainnet": "scripts/build.sh",
+    "upgrade": "node scripts/upgrade.js",
+    "upgrade:mainnet": "npm run build:mainnet; NEAR_ENV=mainnet near scripts/upgrade.js",
+    "sandbox:test": "rm -rf ${SANDBOX_DIR:-/tmp/near-geekpay-test-sandbox} && near-sandbox --home ${SANDBOX_DIR:-/tmp/near-geekpay-test-sandbox} init && near-sandbox --home ${SANDBOX_DIR:-/tmp/near-geekpay-test-sandbox} run",
+    "pretest": "npm run build",
+    "test": "mocha --require tests/start-sandbox.js --require tests/setup-teardown.js tests",
+    "test:wsl": "sudo su - `whoami` --session-command \"cd $PWD; npm run test\" # https://github.com/Microsoft/WSL/issues/1688#issuecomment-532767317"
+  },
+  "devDependencies": {
+    "bn": "^1.0.5",
+    "chai": "^4.3.7",
+    "chai-as-promised": "^7.1.1",
+    "mocha": "^9.1.3",
+    "near-api-js": "^0.44.2",
+    "near-sandbox": "^0.0.15",
+    "port-used": "^2.0.8",
+    "tree-kill": "^1.2.2",
+    "uuid": "^9.0.0"
+  }
+}

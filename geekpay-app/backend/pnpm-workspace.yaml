@@ -1,0 +1,9 @@
+# pnpm blocks dependency lifecycle scripts by default (supply-chain hardening) and requires an
+# explicit yes/no per package. yarn ran puppeteer's postinstall, so it is allowed here to keep the
+# package-manager migration behaviour-neutral.
+# Note: production never downloads a browser anyway — the Dockerfile sets
+# PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true and points at system firefox.
+allowBuilds:
+  puppeteer: true
+  # jest 30s resolver ships prebuilt binaries - no build script needed.
+  unrs-resolver: false

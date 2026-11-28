@@ -1,0 +1,17 @@
+.modal-wallet-container {
+	.current-balance__wallet-balance {
+		margin-top: 0;
+	}
+
+	.MuiButtonBase-root.MuiToggleButton-root {
+		padding: 21px 30px 21px 21px;
+
+		img {
+			width: 24px;
+		}
+
+		.text-small {
+			font-size: 14px;
+		}
+	}
+}

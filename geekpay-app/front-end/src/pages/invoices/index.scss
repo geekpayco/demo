@@ -1,0 +1,12 @@
+@import 'styles/index.scss';
+
+.checkbox-wrapper {
+	position: absolute;
+	width: 20px;
+	height: 20px;
+	z-index: 1;
+}
+
+.warning-bg {
+	background-color: $system-yellow-color-opacity-75;
+}

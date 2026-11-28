@@ -1,0 +1,8 @@
+User-agent: *
+
+Disallow: /
+
+Allow: /auth/signup
+Allow: /auth/login
+
+Sitemap: https://app.geekpay.co/sitemap.txt

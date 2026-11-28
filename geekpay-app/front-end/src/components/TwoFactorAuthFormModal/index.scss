@@ -1,0 +1,15 @@
+@import 'styles/index.scss';
+
+.w-24 {
+	width: 24px;
+}
+
+.two-factor-auth__qr-code {
+	width: 150px;
+	height: 150px;
+}
+
+.two-factor-auth__qr-code,
+.two-factor-auth__code {
+	margin: $half-padding-wrapper 0;
+}

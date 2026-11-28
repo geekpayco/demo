@@ -1,0 +1,61 @@
+@import 'styles/index.scss';
+
+$form-max-width: 414px;
+$form-pt: 60px;
+$form-x: 108px;
+$form-pb: 15px;
+
+.form {
+	padding: $form-pt $form-x $form-pb;
+	font: $font-caps-condensed;
+	position: relative;
+}
+
+.form__input-required-mark {
+	color: $system-red-color;
+	margin-left: 5px;
+}
+
+.form__sign-in {
+	font-weight: bold;
+	margin-left: 5px;
+	cursor: pointer;
+}
+
+.form__line-behind {
+	position: relative;
+}
+
+.form__line-behind:before, .form__line-behind:after {
+	position: absolute;
+	content: '';
+	height: 1px;
+	width: 190px;
+	top: 0;
+	bottom: 0;
+	margin: auto;
+	background: $black-20-color;
+}
+
+.form__line-behind:before {
+	left: 0;
+}
+
+.form__line-behind:after {
+	right: 0;
+}
+
+.form__sign-up {
+	.MuiToggleButtonGroup-root {
+		width: 100%;
+	}
+
+	.MuiButtonBase-root.MuiToggleButton-root {
+		padding: 18px 0;
+		width: 50%;
+
+		> span {
+			font-size: 16px;
+		}
+	}
+}

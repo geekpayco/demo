@@ -1,0 +1,92 @@
+@import 'styles/index.scss';
+
+
+.success-dialog__button__wrapper {
+  display: flex;
+}
+
+.success-dialog__icon__wrapper {
+  margin-top: $general-padding-wrapper;
+  height: 97px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 32px;
+
+  & .success-dialog__icon {
+    font-size: 82px;
+    color: $system-green-color;
+    z-index: 1;
+    background-color: $main-white-color;
+  }
+}
+
+.success-dialog__icon-background-small {
+  position: absolute;
+  width: 69px;
+  height: 69px;
+  background: $system-green-color;
+  left: 50%;
+  transform: translate(-50%, 0);
+  border-radius: 50%;
+  z-index: 2;
+
+  &::before {
+    position: absolute;
+    content: '';
+    width: 15px;
+    height: 30px;
+    border-style: solid;
+    border-color: $main-white-color;
+    border-width: 0px 8px 8px 0;
+    transform: rotate(45deg);
+    margin: auto;
+    top: 0;
+    bottom: 7px;
+    right: 0;
+    left: 0;
+  }
+}
+
+.success-dialog__icon-background-big {
+  position: absolute;
+  content: '';
+  width: 97px;
+  height: 97px;
+  background: $system-green-color-opacity-25;
+  left: 50%;
+  transform: translate(-50%, 0%);
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.success-dialog__note {
+  padding: 0 0 $general-padding-wrapper;
+}
+
+.MuiIconButton-root.success-dialog__button-clear {
+  position: absolute;
+  top: $general-padding-wrapper;
+  right: $general-padding-wrapper;
+}
+
+.transaction-details__wrapper {
+  margin-top: 20px;
+  margin-bottom: 28px;
+  width: 558px;
+}
+
+.transaction-details__item {
+  display: flex;
+  justify-content: space-between;
+
+  &:nth-child(even) {
+    background-color: $light-grey-color;
+  }
+}
+
+.transaction-details__item__title,
+.transaction-details__item__detail {
+  padding: 7px $general-padding-wrapper;
+}

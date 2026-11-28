@@ -1,0 +1,15 @@
+{
+  "name": "Geekpay",
+  "short_name": "Geekpay",
+  "description": "A platform for cross-border digital payments in USDT",
+  "icons": [
+    {
+      "src": "https://images-production-geekpay-eu-central-1-bucket.s3.eu-central-1.amazonaws.com/favicon.svg",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}

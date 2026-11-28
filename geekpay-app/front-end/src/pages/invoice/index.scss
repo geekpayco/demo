@@ -1,0 +1,40 @@
+@import 'styles/index.scss';
+
+.invoice-reviews {
+	padding: 8px 12px;
+	flex-wrap: wrap;
+
+	.review-with-comment {
+		cursor: help;
+	}
+
+	.MuiSvgIcon-root {
+		font-size: $font-size14;
+	}
+}
+
+.invoice-created {
+	padding-left: 54px;
+}
+
+.MuiFormControl-root.MuiTextField-root.custom-invoice-id {
+	width: 200px;
+
+	input {
+		padding: 4px 4px 2px;
+	}
+}
+
+.print .grey-box {
+	background: none;
+}
+
+.__floater__body {
+	button {
+		text-transform: uppercase;
+	}
+
+	button span {
+		font-weight: 500;
+	}
+}

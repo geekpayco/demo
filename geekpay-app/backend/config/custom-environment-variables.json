@@ -1,0 +1,62 @@
+{
+  "port": "PORT",
+  "testPort": "TEST_PORT",
+  "postgresConfig": {
+    "host": "POSTGRES_HOST",
+    "port": "POSTGRES_PORT",
+    "username": "POSTGRES_USER",
+    "password": "POSTGRES_PASSWORD",
+    "database": "POSTGRES_DB"
+  },
+  "origin": "ORIGIN",
+  "appUrl": "APP_URL",
+  "appUrlDev": "APP_URL_DEV",
+  "env": "NODE_ENV",
+
+  "accessTokenPrivateKey": "JWT_ACCESS_TOKEN_PRIVATE_KEY",
+  "accessTokenPublicKey": "JWT_ACCESS_TOKEN_PUBLIC_KEY",
+
+  "mailgunApiKey": "MAILGUN_API_KEY",
+  "mailgunDomain": "MAILGUN_DOMAIN",
+  "mailgunHost": "MAILGUN_HOST",
+  "fromEmail": "FROM_EMAIL",
+  "fromTitle": "FROM_TITLE",
+
+  "otpSigner": "OTP_SIGNER",
+
+  "gaMeasurementId": "GA_MEASUREMENT_ID",
+  "gaApiSecret": "GA_API_SECRET",
+
+  "nearIntentsApiUrl": "NEAR_INTENTS_API_URL",
+  "nearIntentsJwt": "NEAR_INTENTS_JWT",
+  "nearIntentsTreasuryAccount": "NEAR_INTENTS_TREASURY_ACCOUNT",
+  "nearIntentsTreasuryAsset": "NEAR_INTENTS_TREASURY_ASSET",
+  "nearIntentsSlippageBps": "NEAR_INTENTS_SLIPPAGE_BPS",
+  "nearIntentsWithdrawalFeeBps": "NEAR_INTENTS_WITHDRAWAL_FEE_BPS",
+  "nearIntentsConfidentiality": "NEAR_INTENTS_CONFIDENTIALITY",
+  "nearIntentsSignatureRecipient": "NEAR_INTENTS_SIGNATURE_RECIPIENT",
+
+  "nearSigner": "NEAR_SIGNER",
+  "nearContract": "NEAR_CONTRACT",
+  "nearDropper": "NEAR_DROPPER",
+  "nearToken": "NEAR_TOKEN",
+  "nearTokenUSDT": "NEAR_USDT_TOKEN",
+  "nearTokenUSDTT": "NEAR_USDTT_TOKEN",
+  "nearTokenUSDC": "NEAR_USDC_TOKEN",
+  "nearNetwork": "NEAR_NETWORK",
+  "nearNodeUrl": "NEAR_NODE_URL",
+  "nearTransactionsSite": "NEAR_TRANSACTIONS_SITE",
+
+  "ethContract": "ETH_CONTRACT",
+  "ethTransactionsSite": "ETH_TRANSACTIONS_SITE",
+  "tronTransactionsSite": "TRON_TRANSACTIONS_SITE",
+  "bscTransactionsSite": "BSC_TRANSACTIONS_SITE",
+  "polygonTransactionsSite": "POLYGON_TRANSACTIONS_SITE",
+  "ethNetwork": "ETH_NETWORK",
+  "ethNodeUrl": "ETH_NODE_URL",
+  "awsS3Region": "AWS_S3_REGION",
+  "awsS3ImagesBucketName": "AWS_S3_IMAGES_BUCKET_NAME",
+  "awsS3InvoiceDocumentsBucketName": "AWS_S3_DOCUMENTS_BUCKET_NAME",
+  "slackToken": "SLACK_TOKEN",
+  "slackNotificationChannel": "SLACK_NOTIFICATION_CHANNEL"
+}

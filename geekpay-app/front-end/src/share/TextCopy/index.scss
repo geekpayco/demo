@@ -1,0 +1,25 @@
+@import 'styles/index.scss';
+
+.text-copy__wrapper {
+	display: flex;
+	align-items: center;
+
+	&.bold {
+		font: $font-body-medium-semibold;
+		color: $black-100-color;
+	}
+
+	&.copy-button-left {
+		flex-direction: row-reverse;
+	}
+}
+
+.MuiIconButton-root.text-copy__copy-button {
+	margin: 0px 10px;
+	padding: 0;
+
+	& .MuiSvgIcon-root {
+		font-size: 16px;
+		color: $black-40-color;
+	}
+}

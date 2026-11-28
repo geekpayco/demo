@@ -1,0 +1,6 @@
+build/*
+test/*
+.eslintrc.js
+jest.config.js
+ecosystem.config.js
+src/migrations

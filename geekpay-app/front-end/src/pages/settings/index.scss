@@ -1,0 +1,11 @@
+@import 'styles/index.scss';
+
+.nav__link {
+	.company-not-filled {
+		position: absolute;
+		color: $system-red-color;
+		font-size: $font-size16;
+		top: -5px;
+		right: -10px;
+	}
+}

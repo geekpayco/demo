@@ -1,0 +1,25 @@
+@import 'styles/index.scss';
+
+$form-max-width: 414px;
+$form-pt: 60px;
+$form-x: 108px;
+$form-pb: 15px;
+
+.form__forgotPassword {
+	& {
+		padding: $form-pt $form-x $form-pb;
+		font: $font-caps-condensed;
+		position: relative;
+	}
+
+	.form__input-required-mark {
+		color: $system-red-color;
+		margin-left: 5px;
+	}
+
+	.form__sign-in {
+		font-weight: bold;
+		margin-left: 5px;
+		cursor: pointer;
+	}
+}

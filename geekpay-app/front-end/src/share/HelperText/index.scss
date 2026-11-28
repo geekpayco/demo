@@ -1,0 +1,19 @@
+@import 'styles/index.scss';
+
+.hepler-text {
+	width: 100%;
+	font: $font-body-small;
+	font-size: 10px;
+	color: $system-red-color;
+	text-align: start;
+	margin-bottom: 5px;
+
+	&.invisible {
+		user-select: none;
+		opacity: 0;
+
+		&:before {
+			content: '.';
+		}
+	}
+}

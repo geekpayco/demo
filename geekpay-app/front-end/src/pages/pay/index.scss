@@ -1,0 +1,53 @@
+@import 'styles/index.scss';
+
+.pay {
+	position: relative;
+}
+
+.pay__wrapper {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	margin-top: 40px;
+}
+
+.vertical-line {
+	height: 100%;
+	width: 1px;
+	background-color: $black-20-color;
+	margin: 0px 45px;
+}
+
+.pay-h3 {
+	color: $black-70-color;
+}
+.pay__payment-summary {
+	flex: 50%;
+}
+.pay__current-wallet {
+	text-align: left;
+	flex: 50%;
+}
+
+.current-wallet_wrapper {
+	position: relative;
+	width: 100%;
+}
+
+.pay-score {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-top: 20px;
+}
+
+.pay-total {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-top: 28px;
+}
+
+.pay .form__buttons {
+	padding: $general-padding-wrapper 0 0;
+}

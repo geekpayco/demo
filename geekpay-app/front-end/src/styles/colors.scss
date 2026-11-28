@@ -1,0 +1,58 @@
+/* main */
+$main-background-color: #f2f6fc;
+
+$main-active-color: #564ae4;
+$main-white-color: #ffffff;
+
+$main-white-blurred-color: #ffffffcc;
+
+/* black */
+
+$button-inactive-color: #e6e4fb;
+$black-100-color: #111012;
+$black-80-color: #222227;
+$black-70-color: #36353c;
+$black-60-color: #65656f;
+$black-40-color: #a4a4ae;
+$black-20-color: #d5d5dc;
+$light-grey-color: #f5f5fa;
+$light-brand-color: #e7e4fc;
+
+/* gradient */
+
+$main-gradient: linear-gradient(
+	247.79deg,
+	$main-active-color -1.4%,
+	#d07ce6 106.77%
+);
+$secondary-gradient: linear-gradient(
+	65.09deg,
+	#de86ec -23.71%,
+	#fae6ff 106.67%
+);
+$danger-gradient: linear-gradient(
+	311.5deg,
+	#AB69E0 20.16%,
+	#EA2525 109.26%
+);
+$success-gradient: linear-gradient(
+	247.79deg,
+	#12B1BB -1.4%,
+	#A3E90E 106.77%
+);
+
+/* system */
+
+$system-green-color: #3ec70b;
+$system-green-color-opacity-75: rgba(62, 199, 11, 0.75);
+$system-green-color-opacity-25: #3ec70b40;
+$system-yellow-color: #D9AB07;
+$system-yellow-color-opacity-75: rgba(217, 171, 7, 0.75);
+$system-blue-color: #91aef6;
+$system-blue-color-opacity-75: rgba(145, 174, 246, 0.75);
+$system-red-color: #ff3f3f;
+$system-red-color-opacity-75: rgba(255, 63, 63, 0.75);
+
+/* box-shadow */
+
+$main-box-shadow: 0px 4px 60px rgba(219, 218, 235, 0.6);

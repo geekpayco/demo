@@ -1,0 +1,10 @@
+@import 'styles/index.scss';
+
+.contractor__delete-button {
+	display: flex;
+	justify-content: flex-end;
+}
+
+.checkout .form__buttons {
+	padding: $general-padding-wrapper;
+}

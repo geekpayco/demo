@@ -1,0 +1,39 @@
+@import 'styles/index.scss';
+
+.notistack-SnackbarContainer {
+	.notistack-MuiContent {
+		border-radius: $blockBorderRadius;
+		backdrop-filter: blur(5px);
+		box-shadow: none;
+		border: 1px solid $system-green-color-opacity-75;
+		overflow: hidden;
+		flex-wrap: nowrap;
+
+		&-success {
+			background-color: $system-green-color-opacity-75;
+		}
+
+		&-warning {
+			background-color: $system-yellow-color-opacity-75;
+			border-color: $system-yellow-color-opacity-75;
+		}
+
+		&-info {
+			background-color: $system-blue-color-opacity-75;
+			border-color: $system-blue-color-opacity-75;
+		}
+
+		&-error {
+			background-color: $system-red-color-opacity-75;
+			border-color: $system-red-color-opacity-75;
+		}
+
+		#notistack-snackbar {
+			white-space: pre-line;
+		}
+
+		.MuiIconButton-root.clear-icon {
+			color: $main-white-color;
+		}
+	}
+}

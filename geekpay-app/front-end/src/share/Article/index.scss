@@ -1,0 +1,54 @@
+@import 'styles/index.scss';
+
+.article-wrapper {
+	min-height: 183px;
+	height: auto;
+	width: 100%;
+	padding: $general-padding-wrapper;
+	overflow: auto;
+	position: relative;
+
+	border-radius: $blockBorderRadius;
+	box-shadow: $main-box-shadow;
+	background-color: $main-white-color;
+
+	&.grey {
+		box-shadow: none;
+		background-color: $light-grey-color;
+	}
+
+	&:not(.pay) {
+		padding: 0;
+		position: relative;
+		display: flex;
+		flex-direction: column;
+		flex-wrap: nowrap;
+	}
+
+	&.print {
+		border-radius: 0;
+		box-shadow: none;
+	}
+}
+
+.article__h2 {
+	width: 100%;
+	display: flex;
+	align-items: center;
+}
+
+.article__header input:not([type="checkbox"]) {
+	height: 100%;
+	border: none;
+	outline: none;
+}
+
+.MuiIconButton-root.article__header__back {
+	margin: 0 5px 0 -11px;
+	padding-top: 0;
+	padding-bottom: 0;
+}
+
+.article__header__back-arrow {
+	color: $black-80-color;
+}

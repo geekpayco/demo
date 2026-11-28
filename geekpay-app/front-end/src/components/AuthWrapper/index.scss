@@ -1,0 +1,23 @@
+@import 'styles/colors.scss';
+
+$form-max-width: 414px;
+$form-x: 108px;
+
+.root-wrapper {
+	background: url('../../assets/auth-background.png') no-repeat center center
+		fixed;
+	background-size: cover;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-width: inherit;
+	min-height: inherit;
+}
+
+.wrapper {
+	margin: auto auto;
+	width: calc($form-max-width + $form-x * 2);
+	background-color: $main-white-blurred-color;
+	box-shadow: $main-box-shadow;
+	border-radius: 20px;
+}

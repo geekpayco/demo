@@ -1,0 +1,11 @@
+@import 'styles/index.scss';
+
+.MuiIconButton-root.copy-invoice-id {
+	padding: 0;
+
+	& .MuiSvgIcon-root {
+		font-size: $font-size14;
+		color: $black-40-color;
+		margin: 0 0 0 4px;
+	}
+}

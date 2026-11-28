@@ -1,0 +1,82 @@
+@import 'styles/index.scss';
+
+.subscriptions {
+  padding: 50px 20px 20px;
+}
+
+.subscription-item {
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	border-radius: 10px;
+}
+
+.subscription-item-img {
+  flex: 0 0 auto;
+  height: 72px;
+  width: 72px;
+  object-fit: contain;
+  margin-right: 18px;
+}
+
+.subscription-subheader {
+  flex: 1 0 100%;
+  padding-top: 20px;
+}
+
+.subscription-subtitle {
+  font-size: 16px;
+}
+
+.subscription-title {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+.subscription-price {
+  font-size: 50px;
+  font-weight: 600;
+  padding: 20px 0;
+}
+
+.old-price {
+  margin-right: 5px;
+  font-size: 50px;
+  font-weight: 600;
+  text-decoration: line-through;
+}
+
+.price-subtitle {
+  font-size: 20px;
+}
+
+.multiline-chevron {
+	margin-top: 2px;
+}
+
+.switch-notice {
+	width: calc(66.6% + 24px);
+}
+
+.plan-list {
+  flex: 1 1 auto;
+  padding: 10px 0;
+}
+
+.popular {
+  position: relative;
+  &:before {
+    content: 'MOST POPULAR';
+    position: absolute;
+    top: 0;
+    left: -1px;
+    right: -1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 9px 0;
+    background: $main-gradient;
+    color: $main-white-color;
+    font-size: 18px;
+    transform: translateY(-65%);
+    border-radius: 10px 10px 0 0;
+  }
+}

@@ -1,0 +1,18 @@
+# @files-ui/react declares its core dependency as the dist-tag "latest" rather than a semver range,
+# so a fresh resolve silently pulls whatever is newest (2.2.0 today vs the 1.0.4 that was actually
+# in use). Pinned so the version only moves when someone decides to move it.
+overrides:
+  '@files-ui/core': 1.0.4
+
+# pnpm blocks dependency lifecycle scripts by default and wants an explicit decision per package.
+# A package left undecided here makes `pnpm install` exit 1, which fails CI before the build runs.
+#   @dynamicss/dynamicss - transitive of @files-ui/react; styling helper, nothing to compile.
+#   @parcel/watcher      - native file watcher pulled in by the sass bump; nothing here runs
+#                          sass --watch, and the production build does not touch it.
+#   esbuild              - an optional peer of terser-webpack-plugin. webpack.config.js minimises
+#                          with TerserPlugin, so esbuild is never invoked and its postinstall only
+#                          links a platform binary we do not use.
+allowBuilds:
+  '@dynamicss/dynamicss': false
+  '@parcel/watcher': false
+  esbuild: false

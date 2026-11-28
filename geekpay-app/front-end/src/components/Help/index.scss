@@ -1,0 +1,22 @@
+.toggle-help-icon-absolute {
+	position: absolute;
+	right: 80px;
+
+	.toggle-help-icon {
+		position: fixed;
+		bottom: 32px;
+		z-index: 10;
+        height: 58px;
+        width: 46px;
+        & img {
+          height: 100%;
+          width: 100%;
+          object-fit: contain;
+        }
+
+		&:hover img {
+			border-radius: 50%;
+			box-shadow: 0px 2px 4px -1px rgba(0,0,0,0.2), 0px 4px 5px 0px rgba(0,0,0,0.14), 0px 1px 10px 0px rgba(0,0,0,0.12);
+		}
+	}
+}

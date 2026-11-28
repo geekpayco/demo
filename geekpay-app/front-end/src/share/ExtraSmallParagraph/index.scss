@@ -1,0 +1,11 @@
+@import 'styles/index.scss';
+
+.extra-small-paragraph {
+	font: $font-body-small;
+	line-height: $font-size12;
+	color: $black-60-color;
+
+	&.text-right {
+		text-align: right;
+	}
+}

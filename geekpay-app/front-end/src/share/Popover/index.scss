@@ -1,0 +1,56 @@
+@import 'styles/index.scss';
+
+.MuiPopover-root.user-menu .MuiPaper-root {
+	padding-top: 35px;
+	margin-left: 5px;
+}
+
+.MuiPopover-root .MuiPaper-root {
+	background-color: transparent;
+	box-shadow: none;
+	border-radius: 0;
+}
+
+.popover-content__arrow {
+	position: relative;
+
+	&:after,
+	&:before {
+		bottom: -1px;
+		right: 12px;
+		border: solid transparent;
+		content: '';
+		height: 0;
+		width: 0;
+		position: absolute;
+		pointer-events: none;
+	}
+
+	&:after {
+		border-color: rgba(255, 255, 255, 0);
+		border-bottom-color: #ffffff;
+		border-width: 5px;
+		margin-right: -5px;
+	}
+	&:before {
+		border-color: rgba(17, 16, 18, 0);
+		border-bottom-color: #111012;
+		border-width: 7px;
+		margin-right: -7px;
+	}
+}
+
+.popover-content {
+	display: flex;
+	flex-direction: column;
+	align-content: center;
+	align-items: flex-start;
+	padding: 0;
+	background-color: $main-white-color;
+	border: 1px solid $black-100-color;
+	border-radius: $blockBorderRadius;
+
+	.user-menu & {
+		border-top-right-radius: 0;
+	}
+}

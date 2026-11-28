@@ -1,0 +1,61 @@
+@import 'styles/index.scss';
+
+@mixin status($circle-color) {
+	position: relative;
+	display: inline-block;
+	color: $circle-color;
+	padding-left: $half-padding-wrapper;
+	user-select: none;
+	font: inherit;
+
+	&::before {
+		content: '';
+		position: absolute;
+		width: 6px;
+		height: 6px;
+		background-color: $circle-color;
+		border-radius: 50%;
+		left: 0;
+		top: 0;
+		bottom: 0;
+		margin: auto;
+	}
+}
+
+.status {
+	&_paid {
+		@include status($system-green-color);
+	}
+
+	&_draft {
+		@include status($black-60-color);
+	}
+
+	&_in-review {
+		@include status($black-60-color);
+	}
+
+	&_no-invoice {
+		@include status($black-20-color);
+	}
+
+	&_ready-to-pay {
+		@include status($system-yellow-color);
+	}
+
+	&_closed, &_void {
+		@include status($black-100-color);
+	}
+
+	&_pending {
+		@include status($main-active-color);
+	}
+}
+
+.MuiSvgIcon-root.invoice-status-help-icon {
+	font-size: $font-size18;
+
+	.invoices-table & {
+		font-size: $font-size16;
+	}
+}
